@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#fafafa;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    max-width:500px;
+    margin:auto;
+}
+
+header{
+    background:white;
+    padding:15px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+.story-section{
+    display:flex;
+    gap:10px;
+    overflow-x:auto;
+    padding:15px;
+    background:white;
+    margin-top:10px;
+}
+
+.story{
+    min-width:60px;
+    height:60px;
+    border-radius:50%;
+    background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+.post{
+    background:white;
+    margin-top:15px;
+    border:1px solid #ddd;
+}
+
+.user{
+    display:flex;
+    align-items:center;
+    padding:10px;
+}
+
+.avatar{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#0077ff;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-right:10px;
+}
+
+.post img{
+    width:100%;
+    display:block;
+}
+
+.actions{
+    padding:10px;
+}
+
+button{
+    padding:8px 15px;
+    border:none;
+    background:#ff3040;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#likes{
+    padding:0 10px 10px;
+    font-weight:bold;
+}
